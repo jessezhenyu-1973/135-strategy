@@ -114,6 +114,8 @@ def main():
         cap = f"总市值{h['total_cap']}亿" if h['total_cap'] is not None else "市值N/A"
         small = " [小盘]" if h['is_small_cap'] else ""
         stop = f"ATR止损{h['atr_stop']} ({h['stop_pct']}%)" if h['atr_stop'] else "止损N/A"
+        if h.get('stop_pct') is not None and h['stop_pct'] > 0:
+            stop += " ⚠️倒挂(次日即小止损, 历史均-0.3%/3.4天)"
         print(f"{i}. {h['code']} {h['name']}{small} | {h['signal']} | "
               f"收盘{h['close']} 量比{h['vol_ratio']}x | {cap} | {stop}")
 

@@ -206,7 +206,7 @@ def get_universe(con, main_board_only=False):
         # 聚焦沪深主板: 剔除创业板 (3xx 全段)
         if main_board_only and thscode.startswith('3'):
             continue
-        uni.append((thscode, name))
+        uni.append((thscode, name or SYMBOL_NAMES.get(thscode)))
     return uni, latest
 
 
@@ -626,6 +626,8 @@ def main():
             tag += f" [主力{'+' if mf >= 0 else ''}{mf:.1f}亿]"
         if h.get('realtime'):
             tag += " [实时]"
+        if h.get('stop_pct') is not None and h['stop_pct'] > 0:
+            tag += " [⚠️止损倒挂]"  # 吊灯线高于现价: 次日即小止损离场(历史均-0.3%/3.4天), 非剔除项
         return tag
 
     print("【推荐 / 可买入】(按量比降序)")
