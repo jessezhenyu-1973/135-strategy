@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """
 135战法 — ATR止损研究
+
+⚠️ 已作废(2026-12-20 复核, 见 log.md 同日重验条目): 同 run_joint_validation.py —
+退出只记段不 close(), 每股≤1段; highest 固定; ATR=Wilder。勿再引用其绝对收益。
 改动: ① 移动止损从固定8%改为 ATR倍数追踪止损 ② 移除一箭穿心卖出信号(仅ATR/移动止损退出)
 
 对比:

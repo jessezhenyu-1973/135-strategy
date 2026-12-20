@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """
 135战法 — 任务11: V18-ATR × 组合层联合回测
+
+⚠️ 已作废(2026-12-20 复核, 见 log.md 同日重验条目): JointStrategy 退出分支无
+self.close(), 仓位永不清掉 → 每股≤1段永不复入; 入场记信号日收盘(半前瞻);
+highest 固定不随新高上移; ATR=Wilder。本脚本结论(+21%)不代表 V18 实盘策略,
+实盘口径基准请用 outputs/run_atr_exit_revalidation.py 的 E2 行。仅作历史保留。
 在任务10的组合模拟器上, 对比退出机制:
   A. V17退出   — 一箭穿心 + 8%移动止损
   B. ATR退出   — chandelier stop = 最高价 - 2.5×ATR14 (无信号卖出)
