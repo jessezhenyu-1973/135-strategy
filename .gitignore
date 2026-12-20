@@ -19,3 +19,12 @@ outputs/screener_run.log
 outputs/positions.json
 outputs/daily_picks_log.jsonl
 *.duckdb
+
+# 一次性探针/压测缓存/运行产物 (2026-12-20 三连研究补充)
+outputs/_*
+outputs/*.bak_*
+outputs/scan_*.log
+outputs/scan_run*.log
+outputs/screener_dual_yang_today.json
+outputs/task_marks/
+outputs/daily_report_*.md
