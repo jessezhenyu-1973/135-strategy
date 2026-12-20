@@ -72,22 +72,28 @@ def scan_one(t):
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    import argparse as _ap
+    ap = _ap.ArgumentParser()
     ap.add_argument('--top', type=int, default=5)
     ap.add_argument('--json-out', type=str, default=None)
     ap.add_argument('--db', type=str, default=DB_PATH)
     ap.add_argument('--concurrency', type=int, default=CONCURRENCY)
+    from argparse import BooleanOptionalAction
+    ap.add_argument('--main-board', action=BooleanOptionalAction, default=True,
+                    help='默认剔除创业板(落实V18创业板-11.2%禁用, 与14:30任务口径一致); --no-main-board 恢复全池')
     args = ap.parse_args()
 
     t0 = time.time()
     con = duckdb.connect(args.db, read_only=True)
-    universe, latest = get_universe(con)
+    universe, latest = get_universe(con, main_board_only=args.main_board)
     listing_map, listing_src = load_listing_dates_smart(con, latest)
     t_load = time.time()
     alldf, _ = load_all_history(con, days=220)
     memdict = {k: v for k, v in alldf.groupby('thscode', sort=False)}
     con.close()
-    print(f"[扫描] 最新交易日: {latest}  候选池: {len(universe)} 只  (上市日源: {listing_src})")
+    print(f"[扫描] 最新交易日: {latest}  候选池: {len(universe)} 只  "
+          f"({'沪深主板(已剔创业板,V18禁用口径)' if args.main_board else '全池(含创业板,仅研究用)'})"
+          f"  (上市日源: {listing_src})")
     print(f"[内存] {len(alldf)} 行 / {len(memdict)} 只, 载入{time.time()-t_load:.1f}s")
 
     new_stock_cutoff = latest - datetime.timedelta(days=NEW_STOCK_DAYS)
@@ -115,6 +121,7 @@ def main():
         os.path.dirname(os.path.abspath(__file__)), 'screener_dual_yang_today.json')
     with open(out, 'w') as f:
         json.dump({'date': str(latest), 'scanned': len(tasks),
+                   'pool': 'main_board' if args.main_board else 'all',
                    'dual_hits': len(hits), 'top': top, 'all': hits},
                   f, ensure_ascii=False, indent=2)
     print(f"\n结果已保存: {out}")
