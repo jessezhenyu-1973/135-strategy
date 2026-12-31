@@ -1,0 +1,2902 @@
+{
+ "2025 单年|E2 实盘口径 roll20+SMA": [
+  {
+   "code": "601857.SH",
+   "entry_date": "20250106",
+   "exit_date": "20250120",
+   "buy_fill": 8.0303,
+   "sell_fill": 7.6961,
+   "pnl_pct": -4.16
+  },
+  {
+   "code": "600900.SH",
+   "entry_date": "20250102",
+   "exit_date": "20250122",
+   "buy_fill": 27.3204,
+   "sell_fill": 26.7468,
+   "pnl_pct": -2.1
+  },
+  {
+   "code": "002837.SZ",
+   "entry_date": "20250122",
+   "exit_date": "20250205",
+   "buy_fill": 26.3375,
+   "sell_fill": 21.7724,
+   "pnl_pct": -17.33
+  },
+  {
+   "code": "002916.SZ",
+   "entry_date": "20250108",
+   "exit_date": "20250205",
+   "buy_fill": 96.3589,
+   "sell_fill": 91.7381,
+   "pnl_pct": -4.8
+  },
+  {
+   "code": "600066.SH",
+   "entry_date": "20250107",
+   "exit_date": "20250207",
+   "buy_fill": 24.6815,
+   "sell_fill": 23.9607,
+   "pnl_pct": -2.92
+  },
+  {
+   "code": "002353.SZ",
+   "entry_date": "20250205",
+   "exit_date": "20250210",
+   "buy_fill": 37.8695,
+   "sell_fill": 36.5022,
+   "pnl_pct": -3.61
+  },
+  {
+   "code": "000100.SZ",
+   "entry_date": "20250210",
+   "exit_date": "20250213",
+   "buy_fill": 4.9078,
+   "sell_fill": 4.7352,
+   "pnl_pct": -3.52
+  },
+  {
+   "code": "600160.SH",
+   "entry_date": "20250107",
+   "exit_date": "20250213",
+   "buy_fill": 24.5859,
+   "sell_fill": 23.8478,
+   "pnl_pct": -3.0
+  },
+  {
+   "code": "601899.SH",
+   "entry_date": "20250205",
+   "exit_date": "20250218",
+   "buy_fill": 15.7063,
+   "sell_fill": 15.5929,
+   "pnl_pct": -0.72
+  },
+  {
+   "code": "603259.SH",
+   "entry_date": "20250207",
+   "exit_date": "20250225",
+   "buy_fill": 55.7774,
+   "sell_fill": 59.6949,
+   "pnl_pct": 7.02
+  },
+  {
+   "code": "603893.SH",
+   "entry_date": "20250121",
+   "exit_date": "20250227",
+   "buy_fill": 156.6122,
+   "sell_fill": 167.6646,
+   "pnl_pct": 7.06
+  },
+  {
+   "code": "000988.SZ",
+   "entry_date": "20250218",
+   "exit_date": "20250303",
+   "buy_fill": 43.3459,
+   "sell_fill": 42.7934,
+   "pnl_pct": -1.27
+  },
+  {
+   "code": "688008.SH",
+   "entry_date": "20250213",
+   "exit_date": "20250303",
+   "buy_fill": 69.4636,
+   "sell_fill": 75.3938,
+   "pnl_pct": 8.54
+  },
+  {
+   "code": "002074.SZ",
+   "entry_date": "20250304",
+   "exit_date": "20250307",
+   "buy_fill": 23.5267,
+   "sell_fill": 22.8078,
+   "pnl_pct": -3.06
+  },
+  {
+   "code": "688361.SH",
+   "entry_date": "20250307",
+   "exit_date": "20250312",
+   "buy_fill": 102.7247,
+   "sell_fill": 93.8309,
+   "pnl_pct": -8.66
+  },
+  {
+   "code": "000425.SZ",
+   "entry_date": "20250304",
+   "exit_date": "20250318",
+   "buy_fill": 8.4173,
+   "sell_fill": 8.4628,
+   "pnl_pct": 0.54
+  },
+  {
+   "code": "000157.SZ",
+   "entry_date": "20250225",
+   "exit_date": "20250320",
+   "buy_fill": 6.8738,
+   "sell_fill": 7.3239,
+   "pnl_pct": 6.55
+  },
+  {
+   "code": "002460.SZ",
+   "entry_date": "20250318",
+   "exit_date": "20250320",
+   "buy_fill": 36.718,
+   "sell_fill": 35.4663,
+   "pnl_pct": -3.41
+  },
+  {
+   "code": "688041.SH",
+   "entry_date": "20250227",
+   "exit_date": "20250320",
+   "buy_fill": 169.9574,
+   "sell_fill": 151.0861,
+   "pnl_pct": -11.1
+  },
+  {
+   "code": "002594.SZ",
+   "entry_date": "20250320",
+   "exit_date": "20250321",
+   "buy_fill": 131.5038,
+   "sell_fill": 121.8622,
+   "pnl_pct": -7.33
+  },
+  {
+   "code": "000768.SZ",
+   "entry_date": "20250321",
+   "exit_date": "20250324",
+   "buy_fill": 25.3804,
+   "sell_fill": 24.3522,
+   "pnl_pct": -4.05
+  },
+  {
+   "code": "601901.SH",
+   "entry_date": "20250312",
+   "exit_date": "20250326",
+   "buy_fill": 7.8337,
+   "sell_fill": 7.6227,
+   "pnl_pct": -2.69
+  },
+  {
+   "code": "600019.SH",
+   "entry_date": "20250324",
+   "exit_date": "20250331",
+   "buy_fill": 6.9137,
+   "sell_fill": 6.5869,
+   "pnl_pct": -4.73
+  },
+  {
+   "code": "603259.SH",
+   "entry_date": "20250320",
+   "exit_date": "20250403",
+   "buy_fill": 66.7086,
+   "sell_fill": 60.6886,
+   "pnl_pct": -9.02
+  },
+  {
+   "code": "601169.SH",
+   "entry_date": "20250326",
+   "exit_date": "20250407",
+   "buy_fill": 5.5915,
+   "sell_fill": 5.4154,
+   "pnl_pct": -3.15
+  },
+  {
+   "code": "600489.SH",
+   "entry_date": "20250331",
+   "exit_date": "20250407",
+   "buy_fill": 13.4813,
+   "sell_fill": 11.934,
+   "pnl_pct": -11.48
+  },
+  {
+   "code": "000408.SZ",
+   "entry_date": "20250213",
+   "exit_date": "20250407",
+   "buy_fill": 31.2828,
+   "sell_fill": 30.9234,
+   "pnl_pct": -1.15
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20250407",
+   "exit_date": "20250423",
+   "buy_fill": 6.9821,
+   "sell_fill": 6.3725,
+   "pnl_pct": -8.73
+  },
+  {
+   "code": "000975.SZ",
+   "entry_date": "20250320",
+   "exit_date": "20250425",
+   "buy_fill": 18.1218,
+   "sell_fill": 19.3568,
+   "pnl_pct": 6.81
+  },
+  {
+   "code": "002294.SZ",
+   "entry_date": "20250423",
+   "exit_date": "20250515",
+   "buy_fill": 36.9549,
+   "sell_fill": 37.3804,
+   "pnl_pct": 1.15
+  },
+  {
+   "code": "603288.SH",
+   "entry_date": "20250425",
+   "exit_date": "20250609",
+   "buy_fill": 39.7441,
+   "sell_fill": 40.503,
+   "pnl_pct": 1.91
+  },
+  {
+   "code": "600941.SH",
+   "entry_date": "20250408",
+   "exit_date": "20250612",
+   "buy_fill": 102.0733,
+   "sell_fill": 103.7537,
+   "pnl_pct": 1.65
+  },
+  {
+   "code": "601669.SH",
+   "entry_date": "20250609",
+   "exit_date": "20250619",
+   "buy_fill": 4.7071,
+   "sell_fill": 4.4904,
+   "pnl_pct": -4.6
+  },
+  {
+   "code": "003816.SZ",
+   "entry_date": "20250619",
+   "exit_date": "20250630",
+   "buy_fill": 3.5614,
+   "sell_fill": 3.463,
+   "pnl_pct": -2.76
+  },
+  {
+   "code": "600039.SH",
+   "entry_date": "20250403",
+   "exit_date": "20250702",
+   "buy_fill": 7.7345,
+   "sell_fill": 8.4024,
+   "pnl_pct": 8.64
+  },
+  {
+   "code": "002475.SZ",
+   "entry_date": "20250630",
+   "exit_date": "20250731",
+   "buy_fill": 34.2468,
+   "sell_fill": 36.2347,
+   "pnl_pct": 5.8
+  },
+  {
+   "code": "000708.SZ",
+   "entry_date": "20250612",
+   "exit_date": "20250801",
+   "buy_fill": 10.8561,
+   "sell_fill": 12.0389,
+   "pnl_pct": 10.89
+  },
+  {
+   "code": "601601.SH",
+   "entry_date": "20250515",
+   "exit_date": "20250811",
+   "buy_fill": 31.4296,
+   "sell_fill": 34.9287,
+   "pnl_pct": 11.13
+  },
+  {
+   "code": "002202.SZ",
+   "entry_date": "20250811",
+   "exit_date": "20250901",
+   "buy_fill": 10.0302,
+   "sell_fill": 11.1315,
+   "pnl_pct": 10.98
+  },
+  {
+   "code": "000792.SZ",
+   "entry_date": "20250703",
+   "exit_date": "20250904",
+   "buy_fill": 17.7219,
+   "sell_fill": 19.0956,
+   "pnl_pct": 7.75
+  },
+  {
+   "code": "601288.SH",
+   "entry_date": "20250407",
+   "exit_date": "20250916",
+   "buy_fill": 4.6854,
+   "sell_fill": 6.6671,
+   "pnl_pct": 42.3
+  },
+  {
+   "code": "002304.SZ",
+   "entry_date": "20250731",
+   "exit_date": "20250917",
+   "buy_fill": 65.1016,
+   "sell_fill": 68.839,
+   "pnl_pct": 5.74
+  },
+  {
+   "code": "603288.SH",
+   "entry_date": "20250901",
+   "exit_date": "20250918",
+   "buy_fill": 39.7805,
+   "sell_fill": 38.2625,
+   "pnl_pct": -3.82
+  },
+  {
+   "code": "600660.SH",
+   "entry_date": "20250904",
+   "exit_date": "20251014",
+   "buy_fill": 64.0401,
+   "sell_fill": 63.966,
+   "pnl_pct": -0.12
+  },
+  {
+   "code": "688521.SH",
+   "entry_date": "20250801",
+   "exit_date": "20251014",
+   "buy_fill": 94.6602,
+   "sell_fill": 167.9374,
+   "pnl_pct": 77.41
+  },
+  {
+   "code": "002202.SZ",
+   "entry_date": "20250918",
+   "exit_date": "20251016",
+   "buy_fill": 13.394,
+   "sell_fill": 15.8174,
+   "pnl_pct": 18.09
+  },
+  {
+   "code": "601727.SH",
+   "entry_date": "20251014",
+   "exit_date": "20251017",
+   "buy_fill": 10.1373,
+   "sell_fill": 9.0947,
+   "pnl_pct": -10.28
+  },
+  {
+   "code": "001979.SZ",
+   "entry_date": "20250916",
+   "exit_date": "20251024",
+   "buy_fill": 9.6164,
+   "sell_fill": 9.4134,
+   "pnl_pct": -2.11
+  },
+  {
+   "code": "601238.SH",
+   "entry_date": "20251016",
+   "exit_date": "20251104",
+   "buy_fill": 7.9944,
+   "sell_fill": 7.766,
+   "pnl_pct": -2.86
+  },
+  {
+   "code": "600236.SH",
+   "entry_date": "20251022",
+   "exit_date": "20251114",
+   "buy_fill": 7.173,
+   "sell_fill": 6.926,
+   "pnl_pct": -3.44
+  },
+  {
+   "code": "000157.SZ",
+   "entry_date": "20250918",
+   "exit_date": "20251117",
+   "buy_fill": 7.2456,
+   "sell_fill": 7.675,
+   "pnl_pct": 5.93
+  },
+  {
+   "code": "000708.SZ",
+   "entry_date": "20251024",
+   "exit_date": "20251118",
+   "buy_fill": 13.4549,
+   "sell_fill": 14.0168,
+   "pnl_pct": 4.18
+  },
+  {
+   "code": "600066.SH",
+   "entry_date": "20251014",
+   "exit_date": "20251118",
+   "buy_fill": 27.2976,
+   "sell_fill": 28.6584,
+   "pnl_pct": 4.98
+  },
+  {
+   "code": "600019.SH",
+   "entry_date": "20251104",
+   "exit_date": "20251121",
+   "buy_fill": 7.1236,
+   "sell_fill": 6.8712,
+   "pnl_pct": -3.54
+  },
+  {
+   "code": "601318.SH",
+   "entry_date": "20251120",
+   "exit_date": "20251121",
+   "buy_fill": 57.335,
+   "sell_fill": 55.9048,
+   "pnl_pct": -2.49
+  },
+  {
+   "code": "002371.SZ",
+   "entry_date": "20251119",
+   "exit_date": "20251121",
+   "buy_fill": 419.6648,
+   "sell_fill": 385.8147,
+   "pnl_pct": -8.07
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20251121",
+   "exit_date": "20251124",
+   "buy_fill": 11.0946,
+   "sell_fill": 10.9696,
+   "pnl_pct": -1.13
+  },
+  {
+   "code": "601988.SH",
+   "entry_date": "20251120",
+   "exit_date": "20251203",
+   "buy_fill": 5.9095,
+   "sell_fill": 5.6051,
+   "pnl_pct": -5.15
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20251201",
+   "exit_date": "20251205",
+   "buy_fill": 6.9435,
+   "sell_fill": 6.6233,
+   "pnl_pct": -4.61
+  },
+  {
+   "code": "000333.SZ",
+   "entry_date": "20251121",
+   "exit_date": "20251211",
+   "buy_fill": 74.6716,
+   "sell_fill": 74.923,
+   "pnl_pct": 0.34
+  },
+  {
+   "code": "002294.SZ",
+   "entry_date": "20251114",
+   "exit_date": "20251215",
+   "buy_fill": 61.1089,
+   "sell_fill": 55.5057,
+   "pnl_pct": -9.17
+  },
+  {
+   "code": "600930.SH",
+   "entry_date": "20251203",
+   "exit_date": "20251217",
+   "buy_fill": 6.5281,
+   "sell_fill": 6.3369,
+   "pnl_pct": -2.93
+  },
+  {
+   "code": "000657.SZ",
+   "entry_date": "20251217",
+   "exit_date": "20251230",
+   "buy_fill": 28.488,
+   "sell_fill": 27.9177,
+   "pnl_pct": -2.0
+  },
+  {
+   "code": "601628.SH",
+   "entry_date": "20251121",
+   "exit_date": "MTM",
+   "buy_fill": 42.3958,
+   "sell_fill": 44.2061,
+   "pnl_pct": 4.27
+  },
+  {
+   "code": "002353.SZ",
+   "entry_date": "20251205",
+   "exit_date": "MTM",
+   "buy_fill": 71.0406,
+   "sell_fill": 70.2892,
+   "pnl_pct": -1.06
+  },
+  {
+   "code": "688361.SH",
+   "entry_date": "20251212",
+   "exit_date": "MTM",
+   "buy_fill": 154.2773,
+   "sell_fill": 152.7148,
+   "pnl_pct": -1.01
+  },
+  {
+   "code": "002202.SZ",
+   "entry_date": "20251215",
+   "exit_date": "MTM",
+   "buy_fill": 17.3626,
+   "sell_fill": 20.1671,
+   "pnl_pct": 16.15
+  },
+  {
+   "code": "002493.SZ",
+   "entry_date": "20251230",
+   "exit_date": "MTM",
+   "buy_fill": 11.895,
+   "sell_fill": 11.5851,
+   "pnl_pct": -2.6
+  }
+ ],
+ "2025 单年|E1 官方口径 static+Wilder": [
+  {
+   "code": "688126.SH",
+   "entry_date": "20250220",
+   "exit_date": "20250326",
+   "buy_fill": 20.3065,
+   "sell_fill": 18.4468,
+   "pnl_pct": -9.16
+  },
+  {
+   "code": "601618.SH",
+   "entry_date": "20250326",
+   "exit_date": "20250331",
+   "buy_fill": 3.0963,
+   "sell_fill": 2.8935,
+   "pnl_pct": -6.55
+  },
+  {
+   "code": "000807.SZ",
+   "entry_date": "20250210",
+   "exit_date": "20250407",
+   "buy_fill": 15.63,
+   "sell_fill": 14.0544,
+   "pnl_pct": -10.08
+  },
+  {
+   "code": "601877.SH",
+   "entry_date": "20250218",
+   "exit_date": "20250407",
+   "buy_fill": 22.2957,
+   "sell_fill": 20.0899,
+   "pnl_pct": -9.89
+  },
+  {
+   "code": "002648.SZ",
+   "entry_date": "20250205",
+   "exit_date": "20250408",
+   "buy_fill": 18.9307,
+   "sell_fill": 16.7289,
+   "pnl_pct": -11.63
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20250407",
+   "exit_date": "20250429",
+   "buy_fill": 6.9821,
+   "sell_fill": 6.1521,
+   "pnl_pct": -11.89
+  },
+  {
+   "code": "601888.SH",
+   "entry_date": "20250410",
+   "exit_date": "20250509",
+   "buy_fill": 67.7628,
+   "sell_fill": 60.3164,
+   "pnl_pct": -10.99
+  },
+  {
+   "code": "600436.SH",
+   "entry_date": "20250418",
+   "exit_date": "20250528",
+   "buy_fill": 200.3273,
+   "sell_fill": 196.3543,
+   "pnl_pct": -1.98
+  },
+  {
+   "code": "603501.SH",
+   "entry_date": "20250206",
+   "exit_date": "MTM",
+   "buy_fill": 113.0442,
+   "sell_fill": 125.549,
+   "pnl_pct": 11.06
+  },
+  {
+   "code": "600547.SH",
+   "entry_date": "20250331",
+   "exit_date": "MTM",
+   "buy_fill": 26.4069,
+   "sell_fill": 38.2499,
+   "pnl_pct": 44.85
+  },
+  {
+   "code": "600115.SH",
+   "entry_date": "20250507",
+   "exit_date": "MTM",
+   "buy_fill": 3.7968,
+   "sell_fill": 5.9892,
+   "pnl_pct": 57.74
+  },
+  {
+   "code": "601018.SH",
+   "entry_date": "20250514",
+   "exit_date": "MTM",
+   "buy_fill": 3.5779,
+   "sell_fill": 3.5018,
+   "pnl_pct": -2.13
+  },
+  {
+   "code": "600196.SH",
+   "entry_date": "20250603",
+   "exit_date": "MTM",
+   "buy_fill": 24.5911,
+   "sell_fill": 25.9875,
+   "pnl_pct": 5.68
+  }
+ ],
+ "2026 单年(至数据末日)|E2 实盘口径 roll20+SMA": [
+  {
+   "code": "002709.SZ",
+   "entry_date": "20260105",
+   "exit_date": "20260114",
+   "buy_fill": 47.6676,
+   "sell_fill": 42.6108,
+   "pnl_pct": -10.61
+  },
+  {
+   "code": "002281.SZ",
+   "entry_date": "20260106",
+   "exit_date": "20260120",
+   "buy_fill": 69.3086,
+   "sell_fill": 68.9999,
+   "pnl_pct": -0.45
+  },
+  {
+   "code": "688729.SH",
+   "entry_date": "20260106",
+   "exit_date": "20260129",
+   "buy_fill": 26.0978,
+   "sell_fill": 25.9741,
+   "pnl_pct": -0.47
+  },
+  {
+   "code": "000768.SZ",
+   "entry_date": "20260120",
+   "exit_date": "20260130",
+   "buy_fill": 29.8607,
+   "sell_fill": 27.9991,
+   "pnl_pct": -6.23
+  },
+  {
+   "code": "600547.SH",
+   "entry_date": "20260106",
+   "exit_date": "20260130",
+   "buy_fill": 40.6389,
+   "sell_fill": 53.9016,
+   "pnl_pct": 32.64
+  },
+  {
+   "code": "002460.SZ",
+   "entry_date": "20260129",
+   "exit_date": "20260202",
+   "buy_fill": 73.6919,
+   "sell_fill": 65.6236,
+   "pnl_pct": -10.95
+  },
+  {
+   "code": "002230.SZ",
+   "entry_date": "20260130",
+   "exit_date": "20260202",
+   "buy_fill": 59.5691,
+   "sell_fill": 56.7657,
+   "pnl_pct": -4.71
+  },
+  {
+   "code": "000630.SZ",
+   "entry_date": "20260105",
+   "exit_date": "20260202",
+   "buy_fill": 5.7175,
+   "sell_fill": 7.2827,
+   "pnl_pct": 27.38
+  },
+  {
+   "code": "600089.SH",
+   "entry_date": "20260204",
+   "exit_date": "20260205",
+   "buy_fill": 28.6756,
+   "sell_fill": 27.1292,
+   "pnl_pct": -5.39
+  },
+  {
+   "code": "002415.SZ",
+   "entry_date": "20260130",
+   "exit_date": "20260227",
+   "buy_fill": 30.2015,
+   "sell_fill": 30.1987,
+   "pnl_pct": -0.01
+  },
+  {
+   "code": "688361.SH",
+   "entry_date": "20260227",
+   "exit_date": "20260303",
+   "buy_fill": 197.3548,
+   "sell_fill": 169.4946,
+   "pnl_pct": -14.12
+  },
+  {
+   "code": "000157.SZ",
+   "entry_date": "20260204",
+   "exit_date": "20260309",
+   "buy_fill": 9.2038,
+   "sell_fill": 9.0833,
+   "pnl_pct": -1.31
+  },
+  {
+   "code": "601868.SH",
+   "entry_date": "20260303",
+   "exit_date": "20260316",
+   "buy_fill": 2.4932,
+   "sell_fill": 3.3813,
+   "pnl_pct": 35.62
+  },
+  {
+   "code": "600893.SH",
+   "entry_date": "20260204",
+   "exit_date": "20260317",
+   "buy_fill": 49.4107,
+   "sell_fill": 53.6075,
+   "pnl_pct": 8.49
+  },
+  {
+   "code": "601800.SH",
+   "entry_date": "20260316",
+   "exit_date": "20260318",
+   "buy_fill": 8.018,
+   "sell_fill": 7.8726,
+   "pnl_pct": -1.81
+  },
+  {
+   "code": "688702.SH",
+   "entry_date": "20260309",
+   "exit_date": "20260319",
+   "buy_fill": 192.3758,
+   "sell_fill": 171.0917,
+   "pnl_pct": -11.06
+  },
+  {
+   "code": "000895.SZ",
+   "entry_date": "20260317",
+   "exit_date": "20260323",
+   "buy_fill": 27.6885,
+   "sell_fill": 26.4435,
+   "pnl_pct": -4.5
+  },
+  {
+   "code": "600803.SH",
+   "entry_date": "20260320",
+   "exit_date": "20260325",
+   "buy_fill": 22.3109,
+   "sell_fill": 20.368,
+   "pnl_pct": -8.71
+  },
+  {
+   "code": "600027.SH",
+   "entry_date": "20260326",
+   "exit_date": "20260330",
+   "buy_fill": 5.1788,
+   "sell_fill": 4.6858,
+   "pnl_pct": -9.52
+  },
+  {
+   "code": "600938.SH",
+   "entry_date": "20260114",
+   "exit_date": "20260331",
+   "buy_fill": 28.442,
+   "sell_fill": 38.3359,
+   "pnl_pct": 34.79
+  },
+  {
+   "code": "601006.SH",
+   "entry_date": "20260323",
+   "exit_date": "20260407",
+   "buy_fill": 5.033,
+   "sell_fill": 4.9291,
+   "pnl_pct": -2.06
+  },
+  {
+   "code": "002294.SZ",
+   "entry_date": "20260330",
+   "exit_date": "20260413",
+   "buy_fill": 62.2131,
+   "sell_fill": 61.2921,
+   "pnl_pct": -1.48
+  },
+  {
+   "code": "603288.SH",
+   "entry_date": "20260331",
+   "exit_date": "20260417",
+   "buy_fill": 40.149,
+   "sell_fill": 38.9705,
+   "pnl_pct": -2.94
+  },
+  {
+   "code": "003816.SZ",
+   "entry_date": "20260205",
+   "exit_date": "20260417",
+   "buy_fill": 3.8409,
+   "sell_fill": 4.286,
+   "pnl_pct": 11.59
+  },
+  {
+   "code": "002422.SZ",
+   "entry_date": "20260318",
+   "exit_date": "20260423",
+   "buy_fill": 32.8393,
+   "sell_fill": 32.5839,
+   "pnl_pct": -0.78
+  },
+  {
+   "code": "600741.SH",
+   "entry_date": "20260423",
+   "exit_date": "20260428",
+   "buy_fill": 19.2046,
+   "sell_fill": 18.5153,
+   "pnl_pct": -3.59
+  },
+  {
+   "code": "002074.SZ",
+   "entry_date": "20260413",
+   "exit_date": "20260430",
+   "buy_fill": 39.4204,
+   "sell_fill": 36.5342,
+   "pnl_pct": -7.32
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20260428",
+   "exit_date": "20260513",
+   "buy_fill": 10.8763,
+   "sell_fill": 10.5346,
+   "pnl_pct": -3.14
+  },
+  {
+   "code": "603259.SH",
+   "entry_date": "20260430",
+   "exit_date": "20260514",
+   "buy_fill": 107.6761,
+   "sell_fill": 100.8842,
+   "pnl_pct": -6.31
+  },
+  {
+   "code": "688702.SH",
+   "entry_date": "20260417",
+   "exit_date": "20260515",
+   "buy_fill": 227.5991,
+   "sell_fill": 284.4874,
+   "pnl_pct": 24.99
+  },
+  {
+   "code": "003816.SZ",
+   "entry_date": "20260513",
+   "exit_date": "20260521",
+   "buy_fill": 4.7325,
+   "sell_fill": 4.2957,
+   "pnl_pct": -9.23
+  },
+  {
+   "code": "688729.SH",
+   "entry_date": "20260521",
+   "exit_date": "20260522",
+   "buy_fill": 28.22,
+   "sell_fill": 27.8892,
+   "pnl_pct": -1.17
+  },
+  {
+   "code": "600522.SH",
+   "entry_date": "20260407",
+   "exit_date": "20260527",
+   "buy_fill": 30.1206,
+   "sell_fill": 38.7432,
+   "pnl_pct": 28.63
+  },
+  {
+   "code": "002050.SZ",
+   "entry_date": "20260522",
+   "exit_date": "20260528",
+   "buy_fill": 53.6048,
+   "sell_fill": 48.0364,
+   "pnl_pct": -10.39
+  },
+  {
+   "code": "000333.SZ",
+   "entry_date": "20260515",
+   "exit_date": "20260528",
+   "buy_fill": 78.2938,
+   "sell_fill": 74.5923,
+   "pnl_pct": -4.73
+  },
+  {
+   "code": "601168.SH",
+   "entry_date": "20260527",
+   "exit_date": "20260529",
+   "buy_fill": 32.1835,
+   "sell_fill": 30.4142,
+   "pnl_pct": -5.5
+  },
+  {
+   "code": "603228.SH",
+   "entry_date": "20260514",
+   "exit_date": "20260601",
+   "buy_fill": 73.5624,
+   "sell_fill": 71.8705,
+   "pnl_pct": -2.3
+  },
+  {
+   "code": "600930.SH",
+   "entry_date": "20260529",
+   "exit_date": "20260602",
+   "buy_fill": 6.4019,
+   "sell_fill": 6.2995,
+   "pnl_pct": -1.6
+  },
+  {
+   "code": "600027.SH",
+   "entry_date": "20260602",
+   "exit_date": "20260604",
+   "buy_fill": 5.4412,
+   "sell_fill": 5.2667,
+   "pnl_pct": -3.21
+  },
+  {
+   "code": "688183.SH",
+   "entry_date": "20260528",
+   "exit_date": "20260608",
+   "buy_fill": 138.7901,
+   "sell_fill": 111.9084,
+   "pnl_pct": -19.37
+  },
+  {
+   "code": "600188.SH",
+   "entry_date": "20260601",
+   "exit_date": "20260612",
+   "buy_fill": 23.4353,
+   "sell_fill": 22.3481,
+   "pnl_pct": -4.64
+  },
+  {
+   "code": "600674.SH",
+   "entry_date": "20260612",
+   "exit_date": "20260617",
+   "buy_fill": 15.1484,
+   "sell_fill": 14.1554,
+   "pnl_pct": -6.55
+  },
+  {
+   "code": "601869.SH",
+   "entry_date": "20260604",
+   "exit_date": "20260702",
+   "buy_fill": 454.4302,
+   "sell_fill": 461.22,
+   "pnl_pct": 1.49
+  },
+  {
+   "code": "002384.SZ",
+   "entry_date": "20260617",
+   "exit_date": "20260702",
+   "buy_fill": 257.3827,
+   "sell_fill": 221.2813,
+   "pnl_pct": -14.03
+  },
+  {
+   "code": "688525.SH",
+   "entry_date": "20260417",
+   "exit_date": "20260702",
+   "buy_fill": 270.4358,
+   "sell_fill": 417.197,
+   "pnl_pct": 54.27
+  },
+  {
+   "code": "600160.SH",
+   "entry_date": "20260609",
+   "exit_date": "20260707",
+   "buy_fill": 37.1975,
+   "sell_fill": 46.2044,
+   "pnl_pct": 24.21
+  },
+  {
+   "code": "600958.SH",
+   "entry_date": "20260702",
+   "exit_date": "20260710",
+   "buy_fill": 9.3576,
+   "sell_fill": 8.9042,
+   "pnl_pct": -4.85
+  },
+  {
+   "code": "601211.SH",
+   "entry_date": "20260702",
+   "exit_date": "20260710",
+   "buy_fill": 18.8646,
+   "sell_fill": 17.9438,
+   "pnl_pct": -4.88
+  },
+  {
+   "code": "601066.SH",
+   "entry_date": "20260601",
+   "exit_date": "20260710",
+   "buy_fill": 24.1742,
+   "sell_fill": 27.0115,
+   "pnl_pct": 11.74
+  },
+  {
+   "code": "601995.SH",
+   "entry_date": "20260702",
+   "exit_date": "20260728",
+   "buy_fill": 36.0501,
+   "sell_fill": 34.4235,
+   "pnl_pct": -4.51
+  },
+  {
+   "code": "688036.SH",
+   "entry_date": "20260710",
+   "exit_date": "20260804",
+   "buy_fill": 67.6676,
+   "sell_fill": 56.922,
+   "pnl_pct": -15.88
+  },
+  {
+   "code": "000333.SZ",
+   "entry_date": "20260714",
+   "exit_date": "20260807",
+   "buy_fill": 80.8889,
+   "sell_fill": 82.9017,
+   "pnl_pct": 2.49
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20260729",
+   "exit_date": "20260814",
+   "buy_fill": 11.0577,
+   "sell_fill": 10.852,
+   "pnl_pct": -1.86
+  },
+  {
+   "code": "603893.SH",
+   "entry_date": "20260708",
+   "exit_date": "20260818",
+   "buy_fill": 201.1982,
+   "sell_fill": 197.6938,
+   "pnl_pct": -1.74
+  },
+  {
+   "code": "600958.SH",
+   "entry_date": "20260814",
+   "exit_date": "20260819",
+   "buy_fill": 9.0863,
+   "sell_fill": 8.864,
+   "pnl_pct": -2.45
+  },
+  {
+   "code": "600372.SH",
+   "entry_date": "20260811",
+   "exit_date": "20260819",
+   "buy_fill": 11.2962,
+   "sell_fill": 10.8273,
+   "pnl_pct": -4.15
+  },
+  {
+   "code": "600233.SH",
+   "entry_date": "20260819",
+   "exit_date": "20260820",
+   "buy_fill": 18.5829,
+   "sell_fill": 17.3464,
+   "pnl_pct": -6.65
+  },
+  {
+   "code": "688702.SH",
+   "entry_date": "20260819",
+   "exit_date": "20260824",
+   "buy_fill": 378.6807,
+   "sell_fill": 350.758,
+   "pnl_pct": -7.37
+  },
+  {
+   "code": "000975.SZ",
+   "entry_date": "20260820",
+   "exit_date": "20260831",
+   "buy_fill": 27.9502,
+   "sell_fill": 26.3026,
+   "pnl_pct": -5.89
+  },
+  {
+   "code": "603259.SH",
+   "entry_date": "20260713",
+   "exit_date": "20260831",
+   "buy_fill": 120.0643,
+   "sell_fill": 153.9985,
+   "pnl_pct": 28.26
+  },
+  {
+   "code": "601899.SH",
+   "entry_date": "20260824",
+   "exit_date": "20260911",
+   "buy_fill": 34.6022,
+   "sell_fill": 32.202,
+   "pnl_pct": -6.94
+  },
+  {
+   "code": "601658.SH",
+   "entry_date": "20260901",
+   "exit_date": "20260921",
+   "buy_fill": 5.3627,
+   "sell_fill": 5.2166,
+   "pnl_pct": -2.72
+  },
+  {
+   "code": "601169.SH",
+   "entry_date": "20260901",
+   "exit_date": "20260928",
+   "buy_fill": 5.4999,
+   "sell_fill": 5.4402,
+   "pnl_pct": -1.09
+  },
+  {
+   "code": "603268.SH",
+   "entry_date": "20260806",
+   "exit_date": "20261012",
+   "buy_fill": 180.3241,
+   "sell_fill": 194.0304,
+   "pnl_pct": 7.6
+  },
+  {
+   "code": "600926.SH",
+   "entry_date": "20260818",
+   "exit_date": "20261022",
+   "buy_fill": 16.1469,
+   "sell_fill": 16.5402,
+   "pnl_pct": 2.44
+  },
+  {
+   "code": "601857.SH",
+   "entry_date": "20261013",
+   "exit_date": "20261105",
+   "buy_fill": 12.2721,
+   "sell_fill": 12.5174,
+   "pnl_pct": 2.0
+  },
+  {
+   "code": "601088.SH",
+   "entry_date": "20260929",
+   "exit_date": "20261105",
+   "buy_fill": 46.4601,
+   "sell_fill": 47.704,
+   "pnl_pct": 2.68
+  },
+  {
+   "code": "603893.SH",
+   "entry_date": "20261106",
+   "exit_date": "20261118",
+   "buy_fill": 213.063,
+   "sell_fill": 197.2147,
+   "pnl_pct": -7.44
+  },
+  {
+   "code": "001979.SZ",
+   "entry_date": "20260921",
+   "exit_date": "20261119",
+   "buy_fill": 7.3933,
+   "sell_fill": 7.4466,
+   "pnl_pct": 0.72
+  },
+  {
+   "code": "600027.SH",
+   "entry_date": "20260914",
+   "exit_date": "20261130",
+   "buy_fill": 4.9389,
+   "sell_fill": 5.0409,
+   "pnl_pct": 2.07
+  },
+  {
+   "code": "600803.SH",
+   "entry_date": "20261023",
+   "exit_date": "20261130",
+   "buy_fill": 19.6052,
+   "sell_fill": 20.6827,
+   "pnl_pct": 5.5
+  },
+  {
+   "code": "600050.SH",
+   "entry_date": "20261130",
+   "exit_date": "20261209",
+   "buy_fill": 4.4079,
+   "sell_fill": 4.3022,
+   "pnl_pct": -2.4
+  },
+  {
+   "code": "601838.SH",
+   "entry_date": "20261110",
+   "exit_date": "20261221",
+   "buy_fill": 20.3666,
+   "sell_fill": 20.513,
+   "pnl_pct": 0.72
+  },
+  {
+   "code": "600233.SH",
+   "entry_date": "20261120",
+   "exit_date": "20261225",
+   "buy_fill": 18.4832,
+   "sell_fill": 18.7662,
+   "pnl_pct": 1.53
+  },
+  {
+   "code": "002422.SZ",
+   "entry_date": "20261201",
+   "exit_date": "20261225",
+   "buy_fill": 44.5801,
+   "sell_fill": 42.8228,
+   "pnl_pct": -3.94
+  },
+  {
+   "code": "601111.SH",
+   "entry_date": "20261221",
+   "exit_date": "20261229",
+   "buy_fill": 6.3013,
+   "sell_fill": 5.9293,
+   "pnl_pct": -5.9
+  },
+  {
+   "code": "600406.SH",
+   "entry_date": "20261118",
+   "exit_date": "MTM",
+   "buy_fill": 24.6443,
+   "sell_fill": 25.1147,
+   "pnl_pct": 1.91
+  },
+  {
+   "code": "601100.SH",
+   "entry_date": "20261209",
+   "exit_date": "MTM",
+   "buy_fill": 104.2975,
+   "sell_fill": 112.677,
+   "pnl_pct": 8.03
+  },
+  {
+   "code": "002050.SZ",
+   "entry_date": "20261225",
+   "exit_date": "MTM",
+   "buy_fill": 35.4337,
+   "sell_fill": 33.0904,
+   "pnl_pct": -6.61
+  },
+  {
+   "code": "688126.SH",
+   "entry_date": "20261225",
+   "exit_date": "MTM",
+   "buy_fill": 25.7864,
+   "sell_fill": 24.7254,
+   "pnl_pct": -4.11
+  },
+  {
+   "code": "600039.SH",
+   "entry_date": "20261229",
+   "exit_date": "MTM",
+   "buy_fill": 8.6055,
+   "sell_fill": 8.874,
+   "pnl_pct": 3.12
+  }
+ ],
+ "2026 单年(至数据末日)|E1 官方口径 static+Wilder": [
+  {
+   "code": "600893.SH",
+   "entry_date": "20260113",
+   "exit_date": "20260116",
+   "buy_fill": 42.2206,
+   "sell_fill": 40.4248,
+   "pnl_pct": -4.25
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20260115",
+   "exit_date": "20260130",
+   "buy_fill": 6.9435,
+   "sell_fill": 6.4166,
+   "pnl_pct": -7.59
+  },
+  {
+   "code": "601901.SH",
+   "entry_date": "20260130",
+   "exit_date": "20260212",
+   "buy_fill": 7.7038,
+   "sell_fill": 7.5491,
+   "pnl_pct": -2.01
+  },
+  {
+   "code": "688729.SH",
+   "entry_date": "20260106",
+   "exit_date": "20260303",
+   "buy_fill": 26.0978,
+   "sell_fill": 23.5303,
+   "pnl_pct": -9.84
+  },
+  {
+   "code": "688396.SH",
+   "entry_date": "20260108",
+   "exit_date": "20260303",
+   "buy_fill": 58.4057,
+   "sell_fill": 52.177,
+   "pnl_pct": -10.66
+  },
+  {
+   "code": "002179.SZ",
+   "entry_date": "20260312",
+   "exit_date": "20260319",
+   "buy_fill": 37.3403,
+   "sell_fill": 34.0351,
+   "pnl_pct": -8.85
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20260313",
+   "exit_date": "20260320",
+   "buy_fill": 6.7262,
+   "sell_fill": 6.4363,
+   "pnl_pct": -4.31
+  },
+  {
+   "code": "600027.SH",
+   "entry_date": "20260326",
+   "exit_date": "20260330",
+   "buy_fill": 5.1788,
+   "sell_fill": 4.6858,
+   "pnl_pct": -9.52
+  },
+  {
+   "code": "600585.SH",
+   "entry_date": "20260121",
+   "exit_date": "20260416",
+   "buy_fill": 22.325,
+   "sell_fill": 21.2606,
+   "pnl_pct": -4.77
+  },
+  {
+   "code": "600905.SH",
+   "entry_date": "20260306",
+   "exit_date": "20260422",
+   "buy_fill": 4.2333,
+   "sell_fill": 4.0403,
+   "pnl_pct": -4.56
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20260428",
+   "exit_date": "20260515",
+   "buy_fill": 10.8763,
+   "sell_fill": 10.3928,
+   "pnl_pct": -4.45
+  },
+  {
+   "code": "601456.SH",
+   "entry_date": "20260429",
+   "exit_date": "20260528",
+   "buy_fill": 9.5525,
+   "sell_fill": 8.5267,
+   "pnl_pct": -10.74
+  },
+  {
+   "code": "688036.SH",
+   "entry_date": "20260520",
+   "exit_date": "20260608",
+   "buy_fill": 62.5325,
+   "sell_fill": 55.8786,
+   "pnl_pct": -10.64
+  },
+  {
+   "code": "600930.SH",
+   "entry_date": "20260529",
+   "exit_date": "20260609",
+   "buy_fill": 6.4019,
+   "sell_fill": 5.9027,
+   "pnl_pct": -7.8
+  },
+  {
+   "code": "601006.SH",
+   "entry_date": "20260323",
+   "exit_date": "20260610",
+   "buy_fill": 5.033,
+   "sell_fill": 4.8528,
+   "pnl_pct": -3.58
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20260615",
+   "exit_date": "20260624",
+   "buy_fill": 6.5286,
+   "sell_fill": 5.6391,
+   "pnl_pct": -13.62
+  },
+  {
+   "code": "688729.SH",
+   "entry_date": "20260630",
+   "exit_date": "20260717",
+   "buy_fill": 43.0774,
+   "sell_fill": 27.6302,
+   "pnl_pct": -35.86
+  },
+  {
+   "code": "688036.SH",
+   "entry_date": "20260710",
+   "exit_date": "20260805",
+   "buy_fill": 67.6676,
+   "sell_fill": 56.0066,
+   "pnl_pct": -17.23
+  },
+  {
+   "code": "600372.SH",
+   "entry_date": "20260811",
+   "exit_date": "20260819",
+   "buy_fill": 11.2962,
+   "sell_fill": 10.8273,
+   "pnl_pct": -4.15
+  },
+  {
+   "code": "002179.SZ",
+   "entry_date": "20260428",
+   "exit_date": "20260824",
+   "buy_fill": 35.1264,
+   "sell_fill": 32.9506,
+   "pnl_pct": -6.19
+  },
+  {
+   "code": "600690.SH",
+   "entry_date": "20260729",
+   "exit_date": "20260921",
+   "buy_fill": 22.0786,
+   "sell_fill": 19.8542,
+   "pnl_pct": -10.07
+  },
+  {
+   "code": "002648.SZ",
+   "entry_date": "20260121",
+   "exit_date": "MTM",
+   "buy_fill": 20.2972,
+   "sell_fill": 26.5921,
+   "pnl_pct": 31.01
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20260729",
+   "exit_date": "MTM",
+   "buy_fill": 11.0577,
+   "sell_fill": 12.2978,
+   "pnl_pct": 11.21
+  },
+  {
+   "code": "002714.SZ",
+   "entry_date": "20260819",
+   "exit_date": "MTM",
+   "buy_fill": 38.9099,
+   "sell_fill": 41.5252,
+   "pnl_pct": 6.72
+  },
+  {
+   "code": "600941.SH",
+   "entry_date": "20260826",
+   "exit_date": "MTM",
+   "buy_fill": 96.0846,
+   "sell_fill": 106.6678,
+   "pnl_pct": 11.01
+  },
+  {
+   "code": "001979.SZ",
+   "entry_date": "20260921",
+   "exit_date": "MTM",
+   "buy_fill": 7.3933,
+   "sell_fill": 7.8159,
+   "pnl_pct": 5.72
+  }
+ ],
+ "2025-2026 连续|E2 实盘口径 roll20+SMA": [
+  {
+   "code": "601857.SH",
+   "entry_date": "20250106",
+   "exit_date": "20250120",
+   "buy_fill": 8.0303,
+   "sell_fill": 7.6961,
+   "pnl_pct": -4.16
+  },
+  {
+   "code": "600900.SH",
+   "entry_date": "20250102",
+   "exit_date": "20250122",
+   "buy_fill": 27.3204,
+   "sell_fill": 26.7468,
+   "pnl_pct": -2.1
+  },
+  {
+   "code": "002837.SZ",
+   "entry_date": "20250122",
+   "exit_date": "20250205",
+   "buy_fill": 26.3375,
+   "sell_fill": 21.7724,
+   "pnl_pct": -17.33
+  },
+  {
+   "code": "002916.SZ",
+   "entry_date": "20250108",
+   "exit_date": "20250205",
+   "buy_fill": 96.3589,
+   "sell_fill": 91.7381,
+   "pnl_pct": -4.8
+  },
+  {
+   "code": "600066.SH",
+   "entry_date": "20250107",
+   "exit_date": "20250207",
+   "buy_fill": 24.6815,
+   "sell_fill": 23.9607,
+   "pnl_pct": -2.92
+  },
+  {
+   "code": "002353.SZ",
+   "entry_date": "20250205",
+   "exit_date": "20250210",
+   "buy_fill": 37.8695,
+   "sell_fill": 36.5022,
+   "pnl_pct": -3.61
+  },
+  {
+   "code": "000100.SZ",
+   "entry_date": "20250210",
+   "exit_date": "20250213",
+   "buy_fill": 4.9078,
+   "sell_fill": 4.7352,
+   "pnl_pct": -3.52
+  },
+  {
+   "code": "600160.SH",
+   "entry_date": "20250107",
+   "exit_date": "20250213",
+   "buy_fill": 24.5859,
+   "sell_fill": 23.8478,
+   "pnl_pct": -3.0
+  },
+  {
+   "code": "601899.SH",
+   "entry_date": "20250205",
+   "exit_date": "20250218",
+   "buy_fill": 15.7063,
+   "sell_fill": 15.5929,
+   "pnl_pct": -0.72
+  },
+  {
+   "code": "603259.SH",
+   "entry_date": "20250207",
+   "exit_date": "20250225",
+   "buy_fill": 55.7774,
+   "sell_fill": 59.6949,
+   "pnl_pct": 7.02
+  },
+  {
+   "code": "603893.SH",
+   "entry_date": "20250121",
+   "exit_date": "20250227",
+   "buy_fill": 156.6122,
+   "sell_fill": 167.6646,
+   "pnl_pct": 7.06
+  },
+  {
+   "code": "000988.SZ",
+   "entry_date": "20250218",
+   "exit_date": "20250303",
+   "buy_fill": 43.3459,
+   "sell_fill": 42.7934,
+   "pnl_pct": -1.27
+  },
+  {
+   "code": "688008.SH",
+   "entry_date": "20250213",
+   "exit_date": "20250303",
+   "buy_fill": 69.4636,
+   "sell_fill": 75.3938,
+   "pnl_pct": 8.54
+  },
+  {
+   "code": "002074.SZ",
+   "entry_date": "20250304",
+   "exit_date": "20250307",
+   "buy_fill": 23.5267,
+   "sell_fill": 22.8078,
+   "pnl_pct": -3.06
+  },
+  {
+   "code": "688361.SH",
+   "entry_date": "20250307",
+   "exit_date": "20250312",
+   "buy_fill": 102.7247,
+   "sell_fill": 93.8309,
+   "pnl_pct": -8.66
+  },
+  {
+   "code": "000425.SZ",
+   "entry_date": "20250304",
+   "exit_date": "20250318",
+   "buy_fill": 8.4173,
+   "sell_fill": 8.4628,
+   "pnl_pct": 0.54
+  },
+  {
+   "code": "000157.SZ",
+   "entry_date": "20250225",
+   "exit_date": "20250320",
+   "buy_fill": 6.8738,
+   "sell_fill": 7.3239,
+   "pnl_pct": 6.55
+  },
+  {
+   "code": "002460.SZ",
+   "entry_date": "20250318",
+   "exit_date": "20250320",
+   "buy_fill": 36.718,
+   "sell_fill": 35.4663,
+   "pnl_pct": -3.41
+  },
+  {
+   "code": "688041.SH",
+   "entry_date": "20250227",
+   "exit_date": "20250320",
+   "buy_fill": 169.9574,
+   "sell_fill": 151.0861,
+   "pnl_pct": -11.1
+  },
+  {
+   "code": "002594.SZ",
+   "entry_date": "20250320",
+   "exit_date": "20250321",
+   "buy_fill": 131.5038,
+   "sell_fill": 121.8622,
+   "pnl_pct": -7.33
+  },
+  {
+   "code": "000768.SZ",
+   "entry_date": "20250321",
+   "exit_date": "20250324",
+   "buy_fill": 25.3804,
+   "sell_fill": 24.3522,
+   "pnl_pct": -4.05
+  },
+  {
+   "code": "601901.SH",
+   "entry_date": "20250312",
+   "exit_date": "20250326",
+   "buy_fill": 7.8337,
+   "sell_fill": 7.6227,
+   "pnl_pct": -2.69
+  },
+  {
+   "code": "600019.SH",
+   "entry_date": "20250324",
+   "exit_date": "20250331",
+   "buy_fill": 6.9137,
+   "sell_fill": 6.5869,
+   "pnl_pct": -4.73
+  },
+  {
+   "code": "603259.SH",
+   "entry_date": "20250320",
+   "exit_date": "20250403",
+   "buy_fill": 66.7086,
+   "sell_fill": 60.6886,
+   "pnl_pct": -9.02
+  },
+  {
+   "code": "601169.SH",
+   "entry_date": "20250326",
+   "exit_date": "20250407",
+   "buy_fill": 5.5915,
+   "sell_fill": 5.4154,
+   "pnl_pct": -3.15
+  },
+  {
+   "code": "600489.SH",
+   "entry_date": "20250331",
+   "exit_date": "20250407",
+   "buy_fill": 13.4813,
+   "sell_fill": 11.934,
+   "pnl_pct": -11.48
+  },
+  {
+   "code": "000408.SZ",
+   "entry_date": "20250213",
+   "exit_date": "20250407",
+   "buy_fill": 31.2828,
+   "sell_fill": 30.9234,
+   "pnl_pct": -1.15
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20250407",
+   "exit_date": "20250423",
+   "buy_fill": 6.9821,
+   "sell_fill": 6.3725,
+   "pnl_pct": -8.73
+  },
+  {
+   "code": "000975.SZ",
+   "entry_date": "20250320",
+   "exit_date": "20250425",
+   "buy_fill": 18.1218,
+   "sell_fill": 19.3568,
+   "pnl_pct": 6.81
+  },
+  {
+   "code": "002294.SZ",
+   "entry_date": "20250423",
+   "exit_date": "20250515",
+   "buy_fill": 36.9549,
+   "sell_fill": 37.3804,
+   "pnl_pct": 1.15
+  },
+  {
+   "code": "603288.SH",
+   "entry_date": "20250425",
+   "exit_date": "20250609",
+   "buy_fill": 39.7441,
+   "sell_fill": 40.503,
+   "pnl_pct": 1.91
+  },
+  {
+   "code": "600941.SH",
+   "entry_date": "20250408",
+   "exit_date": "20250612",
+   "buy_fill": 102.0733,
+   "sell_fill": 103.7537,
+   "pnl_pct": 1.65
+  },
+  {
+   "code": "601669.SH",
+   "entry_date": "20250609",
+   "exit_date": "20250619",
+   "buy_fill": 4.7071,
+   "sell_fill": 4.4904,
+   "pnl_pct": -4.6
+  },
+  {
+   "code": "003816.SZ",
+   "entry_date": "20250619",
+   "exit_date": "20250630",
+   "buy_fill": 3.5614,
+   "sell_fill": 3.463,
+   "pnl_pct": -2.76
+  },
+  {
+   "code": "600039.SH",
+   "entry_date": "20250403",
+   "exit_date": "20250702",
+   "buy_fill": 7.7345,
+   "sell_fill": 8.4024,
+   "pnl_pct": 8.64
+  },
+  {
+   "code": "002475.SZ",
+   "entry_date": "20250630",
+   "exit_date": "20250731",
+   "buy_fill": 34.2468,
+   "sell_fill": 36.2347,
+   "pnl_pct": 5.8
+  },
+  {
+   "code": "000708.SZ",
+   "entry_date": "20250612",
+   "exit_date": "20250801",
+   "buy_fill": 10.8561,
+   "sell_fill": 12.0389,
+   "pnl_pct": 10.89
+  },
+  {
+   "code": "601601.SH",
+   "entry_date": "20250515",
+   "exit_date": "20250811",
+   "buy_fill": 31.4296,
+   "sell_fill": 34.9287,
+   "pnl_pct": 11.13
+  },
+  {
+   "code": "002202.SZ",
+   "entry_date": "20250811",
+   "exit_date": "20250901",
+   "buy_fill": 10.0302,
+   "sell_fill": 11.1315,
+   "pnl_pct": 10.98
+  },
+  {
+   "code": "000792.SZ",
+   "entry_date": "20250703",
+   "exit_date": "20250904",
+   "buy_fill": 17.7219,
+   "sell_fill": 19.0956,
+   "pnl_pct": 7.75
+  },
+  {
+   "code": "601288.SH",
+   "entry_date": "20250407",
+   "exit_date": "20250916",
+   "buy_fill": 4.6854,
+   "sell_fill": 6.6671,
+   "pnl_pct": 42.3
+  },
+  {
+   "code": "002304.SZ",
+   "entry_date": "20250731",
+   "exit_date": "20250917",
+   "buy_fill": 65.1016,
+   "sell_fill": 68.839,
+   "pnl_pct": 5.74
+  },
+  {
+   "code": "603288.SH",
+   "entry_date": "20250901",
+   "exit_date": "20250918",
+   "buy_fill": 39.7805,
+   "sell_fill": 38.2625,
+   "pnl_pct": -3.82
+  },
+  {
+   "code": "600660.SH",
+   "entry_date": "20250904",
+   "exit_date": "20251014",
+   "buy_fill": 64.0401,
+   "sell_fill": 63.966,
+   "pnl_pct": -0.12
+  },
+  {
+   "code": "688521.SH",
+   "entry_date": "20250801",
+   "exit_date": "20251014",
+   "buy_fill": 94.6602,
+   "sell_fill": 167.9374,
+   "pnl_pct": 77.41
+  },
+  {
+   "code": "002202.SZ",
+   "entry_date": "20250918",
+   "exit_date": "20251016",
+   "buy_fill": 13.394,
+   "sell_fill": 15.8174,
+   "pnl_pct": 18.09
+  },
+  {
+   "code": "601727.SH",
+   "entry_date": "20251014",
+   "exit_date": "20251017",
+   "buy_fill": 10.1373,
+   "sell_fill": 9.0947,
+   "pnl_pct": -10.28
+  },
+  {
+   "code": "001979.SZ",
+   "entry_date": "20250916",
+   "exit_date": "20251024",
+   "buy_fill": 9.6164,
+   "sell_fill": 9.4134,
+   "pnl_pct": -2.11
+  },
+  {
+   "code": "601238.SH",
+   "entry_date": "20251016",
+   "exit_date": "20251104",
+   "buy_fill": 7.9944,
+   "sell_fill": 7.766,
+   "pnl_pct": -2.86
+  },
+  {
+   "code": "600236.SH",
+   "entry_date": "20251022",
+   "exit_date": "20251114",
+   "buy_fill": 7.173,
+   "sell_fill": 6.926,
+   "pnl_pct": -3.44
+  },
+  {
+   "code": "000157.SZ",
+   "entry_date": "20250918",
+   "exit_date": "20251117",
+   "buy_fill": 7.2456,
+   "sell_fill": 7.675,
+   "pnl_pct": 5.93
+  },
+  {
+   "code": "000708.SZ",
+   "entry_date": "20251024",
+   "exit_date": "20251118",
+   "buy_fill": 13.4549,
+   "sell_fill": 14.0168,
+   "pnl_pct": 4.18
+  },
+  {
+   "code": "600066.SH",
+   "entry_date": "20251014",
+   "exit_date": "20251118",
+   "buy_fill": 27.2976,
+   "sell_fill": 28.6584,
+   "pnl_pct": 4.98
+  },
+  {
+   "code": "600019.SH",
+   "entry_date": "20251104",
+   "exit_date": "20251121",
+   "buy_fill": 7.1236,
+   "sell_fill": 6.8712,
+   "pnl_pct": -3.54
+  },
+  {
+   "code": "601318.SH",
+   "entry_date": "20251120",
+   "exit_date": "20251121",
+   "buy_fill": 57.335,
+   "sell_fill": 55.9048,
+   "pnl_pct": -2.49
+  },
+  {
+   "code": "002371.SZ",
+   "entry_date": "20251119",
+   "exit_date": "20251121",
+   "buy_fill": 419.6648,
+   "sell_fill": 385.8147,
+   "pnl_pct": -8.07
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20251121",
+   "exit_date": "20251124",
+   "buy_fill": 11.0946,
+   "sell_fill": 10.9696,
+   "pnl_pct": -1.13
+  },
+  {
+   "code": "601988.SH",
+   "entry_date": "20251120",
+   "exit_date": "20251203",
+   "buy_fill": 5.9095,
+   "sell_fill": 5.6051,
+   "pnl_pct": -5.15
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20251201",
+   "exit_date": "20251205",
+   "buy_fill": 6.9435,
+   "sell_fill": 6.6233,
+   "pnl_pct": -4.61
+  },
+  {
+   "code": "000333.SZ",
+   "entry_date": "20251121",
+   "exit_date": "20251211",
+   "buy_fill": 74.6716,
+   "sell_fill": 74.923,
+   "pnl_pct": 0.34
+  },
+  {
+   "code": "002294.SZ",
+   "entry_date": "20251114",
+   "exit_date": "20251215",
+   "buy_fill": 61.1089,
+   "sell_fill": 55.5057,
+   "pnl_pct": -9.17
+  },
+  {
+   "code": "600930.SH",
+   "entry_date": "20251203",
+   "exit_date": "20251217",
+   "buy_fill": 6.5281,
+   "sell_fill": 6.3369,
+   "pnl_pct": -2.93
+  },
+  {
+   "code": "000657.SZ",
+   "entry_date": "20251217",
+   "exit_date": "20251230",
+   "buy_fill": 28.488,
+   "sell_fill": 27.9177,
+   "pnl_pct": -2.0
+  },
+  {
+   "code": "002202.SZ",
+   "entry_date": "20251215",
+   "exit_date": "20260115",
+   "buy_fill": 17.3626,
+   "sell_fill": 29.6971,
+   "pnl_pct": 71.04
+  },
+  {
+   "code": "601628.SH",
+   "entry_date": "20251121",
+   "exit_date": "20260116",
+   "buy_fill": 42.3958,
+   "sell_fill": 46.1686,
+   "pnl_pct": 8.9
+  },
+  {
+   "code": "000988.SZ",
+   "entry_date": "20260115",
+   "exit_date": "20260129",
+   "buy_fill": 83.1714,
+   "sell_fill": 74.97,
+   "pnl_pct": -9.86
+  },
+  {
+   "code": "688361.SH",
+   "entry_date": "20251212",
+   "exit_date": "20260130",
+   "buy_fill": 154.2773,
+   "sell_fill": 184.7172,
+   "pnl_pct": 19.73
+  },
+  {
+   "code": "002460.SZ",
+   "entry_date": "20260129",
+   "exit_date": "20260202",
+   "buy_fill": 73.6919,
+   "sell_fill": 65.6236,
+   "pnl_pct": -10.95
+  },
+  {
+   "code": "002230.SZ",
+   "entry_date": "20260130",
+   "exit_date": "20260202",
+   "buy_fill": 59.5691,
+   "sell_fill": 56.7657,
+   "pnl_pct": -4.71
+  },
+  {
+   "code": "000157.SZ",
+   "entry_date": "20260204",
+   "exit_date": "20260309",
+   "buy_fill": 9.2038,
+   "sell_fill": 9.0833,
+   "pnl_pct": -1.31
+  },
+  {
+   "code": "002493.SZ",
+   "entry_date": "20251230",
+   "exit_date": "20260309",
+   "buy_fill": 11.895,
+   "sell_fill": 13.6726,
+   "pnl_pct": 14.94
+  },
+  {
+   "code": "002353.SZ",
+   "entry_date": "20251205",
+   "exit_date": "20260312",
+   "buy_fill": 71.0406,
+   "sell_fill": 107.6418,
+   "pnl_pct": 51.52
+  },
+  {
+   "code": "600176.SH",
+   "entry_date": "20260116",
+   "exit_date": "20260316",
+   "buy_fill": 18.5472,
+   "sell_fill": 24.316,
+   "pnl_pct": 31.1
+  },
+  {
+   "code": "600893.SH",
+   "entry_date": "20260204",
+   "exit_date": "20260317",
+   "buy_fill": 49.4107,
+   "sell_fill": 53.6075,
+   "pnl_pct": 8.49
+  },
+  {
+   "code": "601800.SH",
+   "entry_date": "20260316",
+   "exit_date": "20260318",
+   "buy_fill": 8.018,
+   "sell_fill": 7.8726,
+   "pnl_pct": -1.81
+  },
+  {
+   "code": "688702.SH",
+   "entry_date": "20260309",
+   "exit_date": "20260319",
+   "buy_fill": 192.3758,
+   "sell_fill": 171.0917,
+   "pnl_pct": -11.06
+  },
+  {
+   "code": "002202.SZ",
+   "entry_date": "20260312",
+   "exit_date": "20260323",
+   "buy_fill": 31.0444,
+   "sell_fill": 27.0971,
+   "pnl_pct": -12.71
+  },
+  {
+   "code": "000895.SZ",
+   "entry_date": "20260317",
+   "exit_date": "20260323",
+   "buy_fill": 27.6885,
+   "sell_fill": 26.4435,
+   "pnl_pct": -4.5
+  },
+  {
+   "code": "600803.SH",
+   "entry_date": "20260320",
+   "exit_date": "20260325",
+   "buy_fill": 22.3109,
+   "sell_fill": 20.368,
+   "pnl_pct": -8.71
+  },
+  {
+   "code": "600027.SH",
+   "entry_date": "20260326",
+   "exit_date": "20260330",
+   "buy_fill": 5.1788,
+   "sell_fill": 4.6858,
+   "pnl_pct": -9.52
+  },
+  {
+   "code": "600930.SH",
+   "entry_date": "20260326",
+   "exit_date": "20260330",
+   "buy_fill": 7.1984,
+   "sell_fill": 6.3591,
+   "pnl_pct": -11.66
+  },
+  {
+   "code": "600025.SH",
+   "entry_date": "20260309",
+   "exit_date": "20260330",
+   "buy_fill": 10.1523,
+   "sell_fill": 9.8524,
+   "pnl_pct": -2.95
+  },
+  {
+   "code": "601006.SH",
+   "entry_date": "20260323",
+   "exit_date": "20260407",
+   "buy_fill": 5.033,
+   "sell_fill": 4.9291,
+   "pnl_pct": -2.06
+  },
+  {
+   "code": "002294.SZ",
+   "entry_date": "20260330",
+   "exit_date": "20260413",
+   "buy_fill": 62.2131,
+   "sell_fill": 61.2921,
+   "pnl_pct": -1.48
+  },
+  {
+   "code": "603288.SH",
+   "entry_date": "20260331",
+   "exit_date": "20260417",
+   "buy_fill": 40.149,
+   "sell_fill": 38.9705,
+   "pnl_pct": -2.94
+  },
+  {
+   "code": "002422.SZ",
+   "entry_date": "20260318",
+   "exit_date": "20260423",
+   "buy_fill": 32.8393,
+   "sell_fill": 32.5839,
+   "pnl_pct": -0.78
+  },
+  {
+   "code": "600741.SH",
+   "entry_date": "20260423",
+   "exit_date": "20260428",
+   "buy_fill": 19.2046,
+   "sell_fill": 18.5153,
+   "pnl_pct": -3.59
+  },
+  {
+   "code": "002074.SZ",
+   "entry_date": "20260413",
+   "exit_date": "20260430",
+   "buy_fill": 39.4204,
+   "sell_fill": 36.5342,
+   "pnl_pct": -7.32
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20260428",
+   "exit_date": "20260513",
+   "buy_fill": 10.8763,
+   "sell_fill": 10.5346,
+   "pnl_pct": -3.14
+  },
+  {
+   "code": "603259.SH",
+   "entry_date": "20260430",
+   "exit_date": "20260514",
+   "buy_fill": 107.6761,
+   "sell_fill": 100.8842,
+   "pnl_pct": -6.31
+  },
+  {
+   "code": "688702.SH",
+   "entry_date": "20260417",
+   "exit_date": "20260515",
+   "buy_fill": 227.5991,
+   "sell_fill": 284.4874,
+   "pnl_pct": 24.99
+  },
+  {
+   "code": "003816.SZ",
+   "entry_date": "20260513",
+   "exit_date": "20260521",
+   "buy_fill": 4.7325,
+   "sell_fill": 4.2957,
+   "pnl_pct": -9.23
+  },
+  {
+   "code": "688729.SH",
+   "entry_date": "20260521",
+   "exit_date": "20260522",
+   "buy_fill": 28.22,
+   "sell_fill": 27.8892,
+   "pnl_pct": -1.17
+  },
+  {
+   "code": "600522.SH",
+   "entry_date": "20260407",
+   "exit_date": "20260527",
+   "buy_fill": 30.1206,
+   "sell_fill": 38.7432,
+   "pnl_pct": 28.63
+  },
+  {
+   "code": "002050.SZ",
+   "entry_date": "20260522",
+   "exit_date": "20260528",
+   "buy_fill": 53.6048,
+   "sell_fill": 48.0364,
+   "pnl_pct": -10.39
+  },
+  {
+   "code": "000333.SZ",
+   "entry_date": "20260515",
+   "exit_date": "20260528",
+   "buy_fill": 78.2938,
+   "sell_fill": 74.5923,
+   "pnl_pct": -4.73
+  },
+  {
+   "code": "601168.SH",
+   "entry_date": "20260527",
+   "exit_date": "20260529",
+   "buy_fill": 32.1835,
+   "sell_fill": 30.4142,
+   "pnl_pct": -5.5
+  },
+  {
+   "code": "603228.SH",
+   "entry_date": "20260514",
+   "exit_date": "20260601",
+   "buy_fill": 73.5624,
+   "sell_fill": 71.8705,
+   "pnl_pct": -2.3
+  },
+  {
+   "code": "600930.SH",
+   "entry_date": "20260529",
+   "exit_date": "20260602",
+   "buy_fill": 6.4019,
+   "sell_fill": 6.2995,
+   "pnl_pct": -1.6
+  },
+  {
+   "code": "600027.SH",
+   "entry_date": "20260602",
+   "exit_date": "20260604",
+   "buy_fill": 5.4412,
+   "sell_fill": 5.2667,
+   "pnl_pct": -3.21
+  },
+  {
+   "code": "688183.SH",
+   "entry_date": "20260528",
+   "exit_date": "20260608",
+   "buy_fill": 138.7901,
+   "sell_fill": 111.9084,
+   "pnl_pct": -19.37
+  },
+  {
+   "code": "600188.SH",
+   "entry_date": "20260601",
+   "exit_date": "20260612",
+   "buy_fill": 23.4353,
+   "sell_fill": 22.3481,
+   "pnl_pct": -4.64
+  },
+  {
+   "code": "600674.SH",
+   "entry_date": "20260612",
+   "exit_date": "20260617",
+   "buy_fill": 15.1484,
+   "sell_fill": 14.1554,
+   "pnl_pct": -6.55
+  },
+  {
+   "code": "601939.SH",
+   "entry_date": "20260331",
+   "exit_date": "20260618",
+   "buy_fill": 9.3137,
+   "sell_fill": 9.5399,
+   "pnl_pct": 2.43
+  },
+  {
+   "code": "688012.SH",
+   "entry_date": "20260618",
+   "exit_date": "20260702",
+   "buy_fill": 360.6483,
+   "sell_fill": 408.1646,
+   "pnl_pct": 13.18
+  },
+  {
+   "code": "601869.SH",
+   "entry_date": "20260604",
+   "exit_date": "20260702",
+   "buy_fill": 454.4302,
+   "sell_fill": 461.22,
+   "pnl_pct": 1.49
+  },
+  {
+   "code": "002384.SZ",
+   "entry_date": "20260617",
+   "exit_date": "20260702",
+   "buy_fill": 257.3827,
+   "sell_fill": 221.2813,
+   "pnl_pct": -14.03
+  },
+  {
+   "code": "600160.SH",
+   "entry_date": "20260609",
+   "exit_date": "20260707",
+   "buy_fill": 37.1975,
+   "sell_fill": 46.2044,
+   "pnl_pct": 24.21
+  },
+  {
+   "code": "600958.SH",
+   "entry_date": "20260702",
+   "exit_date": "20260710",
+   "buy_fill": 9.3576,
+   "sell_fill": 8.9042,
+   "pnl_pct": -4.85
+  },
+  {
+   "code": "601211.SH",
+   "entry_date": "20260702",
+   "exit_date": "20260710",
+   "buy_fill": 18.8646,
+   "sell_fill": 17.9438,
+   "pnl_pct": -4.88
+  },
+  {
+   "code": "601066.SH",
+   "entry_date": "20260601",
+   "exit_date": "20260710",
+   "buy_fill": 24.1742,
+   "sell_fill": 27.0115,
+   "pnl_pct": 11.74
+  },
+  {
+   "code": "601995.SH",
+   "entry_date": "20260702",
+   "exit_date": "20260728",
+   "buy_fill": 36.0501,
+   "sell_fill": 34.4235,
+   "pnl_pct": -4.51
+  },
+  {
+   "code": "688036.SH",
+   "entry_date": "20260710",
+   "exit_date": "20260804",
+   "buy_fill": 67.6676,
+   "sell_fill": 56.922,
+   "pnl_pct": -15.88
+  },
+  {
+   "code": "000333.SZ",
+   "entry_date": "20260714",
+   "exit_date": "20260807",
+   "buy_fill": 80.8889,
+   "sell_fill": 82.9017,
+   "pnl_pct": 2.49
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20260729",
+   "exit_date": "20260814",
+   "buy_fill": 11.0577,
+   "sell_fill": 10.852,
+   "pnl_pct": -1.86
+  },
+  {
+   "code": "603893.SH",
+   "entry_date": "20260708",
+   "exit_date": "20260818",
+   "buy_fill": 201.1982,
+   "sell_fill": 197.6938,
+   "pnl_pct": -1.74
+  },
+  {
+   "code": "600958.SH",
+   "entry_date": "20260814",
+   "exit_date": "20260819",
+   "buy_fill": 9.0863,
+   "sell_fill": 8.864,
+   "pnl_pct": -2.45
+  },
+  {
+   "code": "600372.SH",
+   "entry_date": "20260811",
+   "exit_date": "20260819",
+   "buy_fill": 11.2962,
+   "sell_fill": 10.8273,
+   "pnl_pct": -4.15
+  },
+  {
+   "code": "600233.SH",
+   "entry_date": "20260819",
+   "exit_date": "20260820",
+   "buy_fill": 18.5829,
+   "sell_fill": 17.3464,
+   "pnl_pct": -6.65
+  },
+  {
+   "code": "688702.SH",
+   "entry_date": "20260819",
+   "exit_date": "20260824",
+   "buy_fill": 378.6807,
+   "sell_fill": 350.758,
+   "pnl_pct": -7.37
+  },
+  {
+   "code": "000975.SZ",
+   "entry_date": "20260820",
+   "exit_date": "20260831",
+   "buy_fill": 27.9502,
+   "sell_fill": 26.3026,
+   "pnl_pct": -5.89
+  },
+  {
+   "code": "603259.SH",
+   "entry_date": "20260713",
+   "exit_date": "20260831",
+   "buy_fill": 120.0643,
+   "sell_fill": 153.9985,
+   "pnl_pct": 28.26
+  },
+  {
+   "code": "601899.SH",
+   "entry_date": "20260824",
+   "exit_date": "20260911",
+   "buy_fill": 34.6022,
+   "sell_fill": 32.202,
+   "pnl_pct": -6.94
+  },
+  {
+   "code": "601658.SH",
+   "entry_date": "20260901",
+   "exit_date": "20260921",
+   "buy_fill": 5.3627,
+   "sell_fill": 5.2166,
+   "pnl_pct": -2.72
+  },
+  {
+   "code": "601169.SH",
+   "entry_date": "20260901",
+   "exit_date": "20260928",
+   "buy_fill": 5.4999,
+   "sell_fill": 5.4402,
+   "pnl_pct": -1.09
+  },
+  {
+   "code": "603268.SH",
+   "entry_date": "20260806",
+   "exit_date": "20261012",
+   "buy_fill": 180.3241,
+   "sell_fill": 194.0304,
+   "pnl_pct": 7.6
+  },
+  {
+   "code": "600926.SH",
+   "entry_date": "20260818",
+   "exit_date": "20261022",
+   "buy_fill": 16.1469,
+   "sell_fill": 16.5402,
+   "pnl_pct": 2.44
+  },
+  {
+   "code": "601857.SH",
+   "entry_date": "20261013",
+   "exit_date": "20261105",
+   "buy_fill": 12.2721,
+   "sell_fill": 12.5174,
+   "pnl_pct": 2.0
+  },
+  {
+   "code": "601088.SH",
+   "entry_date": "20260929",
+   "exit_date": "20261105",
+   "buy_fill": 46.4601,
+   "sell_fill": 47.704,
+   "pnl_pct": 2.68
+  },
+  {
+   "code": "603893.SH",
+   "entry_date": "20261106",
+   "exit_date": "20261118",
+   "buy_fill": 213.063,
+   "sell_fill": 197.2147,
+   "pnl_pct": -7.44
+  },
+  {
+   "code": "001979.SZ",
+   "entry_date": "20260921",
+   "exit_date": "20261119",
+   "buy_fill": 7.3933,
+   "sell_fill": 7.4466,
+   "pnl_pct": 0.72
+  },
+  {
+   "code": "600027.SH",
+   "entry_date": "20260914",
+   "exit_date": "20261130",
+   "buy_fill": 4.9389,
+   "sell_fill": 5.0409,
+   "pnl_pct": 2.07
+  },
+  {
+   "code": "600803.SH",
+   "entry_date": "20261023",
+   "exit_date": "20261130",
+   "buy_fill": 19.6052,
+   "sell_fill": 20.6827,
+   "pnl_pct": 5.5
+  },
+  {
+   "code": "600050.SH",
+   "entry_date": "20261130",
+   "exit_date": "20261209",
+   "buy_fill": 4.4079,
+   "sell_fill": 4.3022,
+   "pnl_pct": -2.4
+  },
+  {
+   "code": "601838.SH",
+   "entry_date": "20261110",
+   "exit_date": "20261221",
+   "buy_fill": 20.3666,
+   "sell_fill": 20.513,
+   "pnl_pct": 0.72
+  },
+  {
+   "code": "600233.SH",
+   "entry_date": "20261120",
+   "exit_date": "20261225",
+   "buy_fill": 18.4832,
+   "sell_fill": 18.7662,
+   "pnl_pct": 1.53
+  },
+  {
+   "code": "002422.SZ",
+   "entry_date": "20261201",
+   "exit_date": "20261225",
+   "buy_fill": 44.5801,
+   "sell_fill": 42.8228,
+   "pnl_pct": -3.94
+  },
+  {
+   "code": "601111.SH",
+   "entry_date": "20261221",
+   "exit_date": "20261229",
+   "buy_fill": 6.3013,
+   "sell_fill": 5.9293,
+   "pnl_pct": -5.9
+  },
+  {
+   "code": "600406.SH",
+   "entry_date": "20261118",
+   "exit_date": "MTM",
+   "buy_fill": 24.6443,
+   "sell_fill": 25.1147,
+   "pnl_pct": 1.91
+  },
+  {
+   "code": "601100.SH",
+   "entry_date": "20261209",
+   "exit_date": "MTM",
+   "buy_fill": 104.2975,
+   "sell_fill": 112.677,
+   "pnl_pct": 8.03
+  },
+  {
+   "code": "002050.SZ",
+   "entry_date": "20261225",
+   "exit_date": "MTM",
+   "buy_fill": 35.4337,
+   "sell_fill": 33.0904,
+   "pnl_pct": -6.61
+  },
+  {
+   "code": "688126.SH",
+   "entry_date": "20261225",
+   "exit_date": "MTM",
+   "buy_fill": 25.7864,
+   "sell_fill": 24.7254,
+   "pnl_pct": -4.11
+  },
+  {
+   "code": "600039.SH",
+   "entry_date": "20261229",
+   "exit_date": "MTM",
+   "buy_fill": 8.6055,
+   "sell_fill": 8.874,
+   "pnl_pct": 3.12
+  }
+ ],
+ "2025-2026 连续|E1 官方口径 static+Wilder": [
+  {
+   "code": "688126.SH",
+   "entry_date": "20250220",
+   "exit_date": "20250326",
+   "buy_fill": 20.3065,
+   "sell_fill": 18.4468,
+   "pnl_pct": -9.16
+  },
+  {
+   "code": "601618.SH",
+   "entry_date": "20250326",
+   "exit_date": "20250331",
+   "buy_fill": 3.0963,
+   "sell_fill": 2.8935,
+   "pnl_pct": -6.55
+  },
+  {
+   "code": "000807.SZ",
+   "entry_date": "20250210",
+   "exit_date": "20250407",
+   "buy_fill": 15.63,
+   "sell_fill": 14.0544,
+   "pnl_pct": -10.08
+  },
+  {
+   "code": "601877.SH",
+   "entry_date": "20250218",
+   "exit_date": "20250407",
+   "buy_fill": 22.2957,
+   "sell_fill": 20.0899,
+   "pnl_pct": -9.89
+  },
+  {
+   "code": "002648.SZ",
+   "entry_date": "20250205",
+   "exit_date": "20250408",
+   "buy_fill": 18.9307,
+   "sell_fill": 16.7289,
+   "pnl_pct": -11.63
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20250407",
+   "exit_date": "20250429",
+   "buy_fill": 6.9821,
+   "sell_fill": 6.1521,
+   "pnl_pct": -11.89
+  },
+  {
+   "code": "601888.SH",
+   "entry_date": "20250410",
+   "exit_date": "20250509",
+   "buy_fill": 67.7628,
+   "sell_fill": 60.3164,
+   "pnl_pct": -10.99
+  },
+  {
+   "code": "600436.SH",
+   "entry_date": "20250418",
+   "exit_date": "20250528",
+   "buy_fill": 200.3273,
+   "sell_fill": 196.3543,
+   "pnl_pct": -1.98
+  },
+  {
+   "code": "603501.SH",
+   "entry_date": "20250206",
+   "exit_date": "20260323",
+   "buy_fill": 113.0442,
+   "sell_fill": 98.3451,
+   "pnl_pct": -13.0
+  },
+  {
+   "code": "600196.SH",
+   "entry_date": "20250603",
+   "exit_date": "20260521",
+   "buy_fill": 24.5911,
+   "sell_fill": 23.2602,
+   "pnl_pct": -5.41
+  },
+  {
+   "code": "688729.SH",
+   "entry_date": "20260521",
+   "exit_date": "20260605",
+   "buy_fill": 28.22,
+   "sell_fill": 23.8395,
+   "pnl_pct": -15.52
+  },
+  {
+   "code": "601018.SH",
+   "entry_date": "20250514",
+   "exit_date": "20260608",
+   "buy_fill": 3.5779,
+   "sell_fill": 3.2549,
+   "pnl_pct": -9.03
+  },
+  {
+   "code": "601006.SH",
+   "entry_date": "20260323",
+   "exit_date": "20260610",
+   "buy_fill": 5.033,
+   "sell_fill": 4.8528,
+   "pnl_pct": -3.58
+  },
+  {
+   "code": "000958.SZ",
+   "entry_date": "20260615",
+   "exit_date": "20260624",
+   "buy_fill": 6.5286,
+   "sell_fill": 5.6391,
+   "pnl_pct": -13.62
+  },
+  {
+   "code": "600547.SH",
+   "entry_date": "20250331",
+   "exit_date": "20260626",
+   "buy_fill": 26.4069,
+   "sell_fill": 22.7266,
+   "pnl_pct": -13.94
+  },
+  {
+   "code": "688729.SH",
+   "entry_date": "20260630",
+   "exit_date": "20260717",
+   "buy_fill": 43.0774,
+   "sell_fill": 27.6302,
+   "pnl_pct": -35.86
+  },
+  {
+   "code": "600115.SH",
+   "entry_date": "20250507",
+   "exit_date": "20260717",
+   "buy_fill": 3.7968,
+   "sell_fill": 3.5037,
+   "pnl_pct": -7.72
+  },
+  {
+   "code": "688036.SH",
+   "entry_date": "20260710",
+   "exit_date": "20260805",
+   "buy_fill": 67.6676,
+   "sell_fill": 56.0066,
+   "pnl_pct": -17.23
+  },
+  {
+   "code": "603288.SH",
+   "entry_date": "20260731",
+   "exit_date": "20260813",
+   "buy_fill": 38.5092,
+   "sell_fill": 36.1349,
+   "pnl_pct": -6.17
+  },
+  {
+   "code": "600372.SH",
+   "entry_date": "20260811",
+   "exit_date": "20260819",
+   "buy_fill": 11.2962,
+   "sell_fill": 10.8273,
+   "pnl_pct": -4.15
+  },
+  {
+   "code": "600809.SH",
+   "entry_date": "20260814",
+   "exit_date": "20260821",
+   "buy_fill": 123.7424,
+   "sell_fill": 116.3404,
+   "pnl_pct": -5.98
+  },
+  {
+   "code": "600690.SH",
+   "entry_date": "20260729",
+   "exit_date": "20260921",
+   "buy_fill": 22.0786,
+   "sell_fill": 19.8542,
+   "pnl_pct": -10.07
+  },
+  {
+   "code": "000100.SZ",
+   "entry_date": "20260605",
+   "exit_date": "20261014",
+   "buy_fill": 4.8044,
+   "sell_fill": 4.452,
+   "pnl_pct": -7.34
+  },
+  {
+   "code": "601238.SH",
+   "entry_date": "20260821",
+   "exit_date": "20261020",
+   "buy_fill": 5.1192,
+   "sell_fill": 4.9411,
+   "pnl_pct": -3.48
+  },
+  {
+   "code": "601006.SH",
+   "entry_date": "20261023",
+   "exit_date": "20261210",
+   "buy_fill": 4.8387,
+   "sell_fill": 4.6915,
+   "pnl_pct": -3.04
+  },
+  {
+   "code": "000001.SZ",
+   "entry_date": "20260729",
+   "exit_date": "MTM",
+   "buy_fill": 11.0577,
+   "sell_fill": 12.2978,
+   "pnl_pct": 11.21
+  },
+  {
+   "code": "002714.SZ",
+   "entry_date": "20260819",
+   "exit_date": "MTM",
+   "buy_fill": 38.9099,
+   "sell_fill": 41.5252,
+   "pnl_pct": 6.72
+  },
+  {
+   "code": "001979.SZ",
+   "entry_date": "20260921",
+   "exit_date": "MTM",
+   "buy_fill": 7.3933,
+   "sell_fill": 7.8159,
+   "pnl_pct": 5.72
+  },
+  {
+   "code": "600028.SH",
+   "entry_date": "20261015",
+   "exit_date": "MTM",
+   "buy_fill": 5.4298,
+   "sell_fill": 5.9892,
+   "pnl_pct": 10.3
+  },
+  {
+   "code": "600436.SH",
+   "entry_date": "20261211",
+   "exit_date": "MTM",
+   "buy_fill": 140.8632,
+   "sell_fill": 142.0441,
+   "pnl_pct": 0.84
+  }
+ ]
+}
